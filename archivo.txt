@@ -1,3 +1,2 @@
 version 1: Este en el contenido inicial del archivo.
 Versión 3: Se agregó otra línea adicional.
-Versión 6: Se agregó una nueva línea al archivo.
